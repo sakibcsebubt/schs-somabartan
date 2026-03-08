@@ -1,0 +1,564 @@
+/* ===================== BASE & CUSTOM STYLES ===================== */
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
+
+/* Selection color */
+::selection {
+    background: #eab308;
+    color: #0f1d32;
+}
+
+/* ===================== NAVIGATION ===================== */
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.7);
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: #facc15;
+    background: rgba(255, 255, 255, 0.08);
+}
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 2px;
+    background: #eab308;
+    border-radius: 1px;
+}
+
+.mobile-nav-link {
+    display: block;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.mobile-nav-link:hover {
+    color: #facc15;
+    background: rgba(255, 255, 255, 0.08);
+    padding-left: 1.5rem;
+}
+
+/* Navbar scrolled state */
+#navbar.scrolled {
+    background: rgba(15, 29, 50, 0.95);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* ===================== HERO ===================== */
+
+.countdown-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 1rem;
+    padding: 1rem 1.5rem;
+    min-width: 80px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.countdown-box:hover {
+    transform: translateY(-4px);
+    border-color: rgba(234, 179, 8, 0.4);
+}
+
+/* ===================== BUTTONS ===================== */
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.875rem 2rem;
+    background: linear-gradient(135deg, #eab308, #ca8a04);
+    color: #0f1d32;
+    font-weight: 700;
+    border-radius: 0.75rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(234, 179, 8, 0.3);
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(234, 179, 8, 0.4);
+}
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.875rem 2rem;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    font-weight: 600;
+    border-radius: 0.75rem;
+    transition: all 0.3s ease;
+}
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+/* ===================== STATS CARDS ===================== */
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    padding: 1.25rem 1rem;
+    border-radius: 1rem;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-color: #eab308;
+}
+
+/* ===================== EVENT CARDS ===================== */
+
+.event-card {
+    background: white;
+    border-radius: 1.25rem;
+    padding: 2rem;
+    border: 1px solid #e2e8f0;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+.event-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #eab308, #3b82f6);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border-color: transparent;
+}
+.event-card:hover::before {
+    transform: scaleX(1);
+}
+
+.event-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+    transition: transform 0.3s ease;
+}
+.event-card:hover .event-icon {
+    transform: scale(1.1) rotate(-5deg);
+}
+
+/* ===================== SCHEDULE / TIMELINE ===================== */
+
+.day-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.day-tab:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+.day-tab.active {
+    background: linear-gradient(135deg, #eab308, #ca8a04);
+    color: #0f1d32;
+    border-color: transparent;
+    box-shadow: 0 4px 15px rgba(234, 179, 8, 0.3);
+}
+.day-tab.active span {
+    opacity: 1 !important;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+    margin-bottom: 2.5rem;
+}
+.timeline-dot {
+    position: absolute;
+    left: 4px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    background: #eab308;
+    border-radius: 50%;
+    border: 3px solid #1e3a5f;
+    z-index: 1;
+    transition: all 0.3s ease;
+}
+.timeline-item:hover .timeline-dot {
+    transform: scale(1.5);
+    box-shadow: 0 0 15px rgba(234, 179, 8, 0.5);
+}
+
+@media (min-width: 768px) {
+    .timeline-item {
+        justify-content: center;
+    }
+    .timeline-dot {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .timeline-item:hover .timeline-dot {
+        transform: translateX(-50%) scale(1.5);
+    }
+    .timeline-item:not(.md\:flex-row-reverse) .timeline-content {
+        margin-right: auto;
+        padding-right: 3rem;
+    }
+    .timeline-item.md\:flex-row-reverse .timeline-content {
+        margin-left: auto;
+        padding-left: 3rem;
+    }
+}
+
+.timeline-content {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1rem;
+    padding: 1.25rem 1.5rem;
+    transition: all 0.3s ease;
+}
+.timeline-content:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(234, 179, 8, 0.3);
+}
+
+.timeline-time {
+    display: inline-block;
+    background: rgba(234, 179, 8, 0.15);
+    color: #facc15;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ===================== GALLERY ===================== */
+
+.gallery-item {
+    border-radius: 1rem;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+.gallery-item:hover {
+    transform: scale(1.03);
+}
+
+.gallery-placeholder {
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+}
+.gallery-item:hover .gallery-placeholder {
+    filter: brightness(1.2);
+}
+
+.gallery-item.col-span-2.row-span-2 .gallery-placeholder {
+    min-height: 380px;
+}
+
+/* ===================== FORM STYLES ===================== */
+
+.form-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #1e3a5f;
+    margin-bottom: 0.5rem;
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 0.75rem;
+    font-size: 0.95rem;
+    font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+    color: #1e3a5f;
+    background: #f8fafc;
+    transition: all 0.3s ease;
+    outline: none;
+}
+.form-input:focus {
+    border-color: #3b82f6;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+.form-input::placeholder {
+    color: #94a3b8;
+}
+
+.radio-label,
+.checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-size: 0.875rem;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+}
+.radio-label:hover,
+.checkbox-label:hover {
+    border-color: #93c5fd;
+    background: #eff6ff;
+}
+
+.radio-input:checked + span,
+.checkbox-input:checked + span {
+    color: #2563eb;
+    font-weight: 600;
+}
+.radio-label:has(.radio-input:checked),
+.checkbox-label:has(.checkbox-input:checked) {
+    border-color: #3b82f6;
+    background: #eff6ff;
+}
+
+/* ===================== COMMITTEE CARDS ===================== */
+
+.committee-card {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 1.25rem;
+    border: 1px solid #e2e8f0;
+    transition: all 0.4s ease;
+}
+.committee-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: #eab308;
+}
+
+/* ===================== CONTACT CARDS ===================== */
+
+.contact-card {
+    text-align: center;
+    background: #f8fafc;
+    padding: 2rem;
+    border-radius: 1.25rem;
+    border: 1px solid #e2e8f0;
+    transition: all 0.4s ease;
+}
+.contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: #eab308;
+    background: white;
+}
+
+/* ===================== SOCIAL ICONS ===================== */
+
+.social-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    transition: all 0.3s ease;
+}
+.social-icon:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ===================== ANIMATIONS ===================== */
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.animate-fade-in-down {
+    animation: fadeInDown 0.8s ease forwards;
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.8s ease forwards;
+    opacity: 0;
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Scroll animations */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.scroll-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Particle animation */
+.particle {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    pointer-events: none;
+    animation: particleFloat linear infinite;
+}
+
+@keyframes particleFloat {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-10vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* ===================== BACK TO TOP ===================== */
+
+#backToTop.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ===================== RESPONSIVE ADJUSTMENTS ===================== */
+
+@media (max-width: 640px) {
+    .countdown-box {
+        min-width: 70px;
+        padding: 0.75rem 1rem;
+    }
+    .countdown-box span:first-child {
+        font-size: 1.5rem;
+    }
+    .gallery-item.col-span-2.row-span-2 .gallery-placeholder {
+        min-height: 250px;
+    }
+}
+
+/* ===================== LOADER ===================== */
+
+.page-loader {
+    position: fixed;
+    inset: 0;
+    background: #0f1d32;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+.page-loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+.loader-spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid rgba(234, 179, 8, 0.2);
+    border-top-color: #eab308;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

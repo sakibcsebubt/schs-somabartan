@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:shankhchurahs.edu.bd)",
+      "Bash(ng version:*)",
+      "Bash(ng new:*)"
+    ]
+  }
+}

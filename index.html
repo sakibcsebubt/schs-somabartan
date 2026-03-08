@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সমাবর্তন ২০২৬ | শাঁখচূড়া উচ্চ বিদ্যালয়</title>
+    <meta name="description" content="শাঁখচূড়া উচ্চ বিদ্যালয়ের বার্ষিক সমাবর্তন অনুষ্ঠান ২০২৬। পুনর্মিলনী, সাংস্কৃতিক অনুষ্ঠান এবং আনন্দময় স্মৃতিচারণ।">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { 50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 800: '#1e3a5f', 900: '#0f1d32' },
+                        accent: { 400: '#facc15', 500: '#eab308', 600: '#ca8a04' },
+                        emerald: { 500: '#10b981', 600: '#059669' }
+                    },
+                    fontFamily: {
+                        bengali: ['"Noto Sans Bengali"', '"Hind Siliguri"', 'sans-serif'],
+                        display: ['"Playfair Display"', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700;800&family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-bengali bg-white text-gray-800 overflow-x-hidden">
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-accent-500 flex items-center justify-center text-primary-900 font-bold text-lg md:text-xl shadow-lg group-hover:scale-110 transition-transform">
+                        শা
+                    </div>
+                    <div class="hidden sm:block">
+                        <p class="text-white font-bold text-sm md:text-base leading-tight">শাঁখচূড়া উচ্চ বিদ্যালয়</p>
+                        <p class="text-accent-400 text-xs">সমাবর্তন ২০২৬</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="#home" class="nav-link active">হোম</a>
+                    <a href="#about" class="nav-link">সম্পর্কে</a>
+                    <a href="#events" class="nav-link">অনুষ্ঠান</a>
+                    <a href="#schedule" class="nav-link">সময়সূচি</a>
+                    <a href="#gallery" class="nav-link">গ্যালারি</a>
+                    <a href="#registration" class="nav-link">নিবন্ধন</a>
+                    <a href="#contact" class="nav-link">যোগাযোগ</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menuBtn" class="md:hidden text-white text-2xl focus:outline-none" aria-label="Toggle menu">
+                    <i class="fas fa-bars" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-primary-900/98 backdrop-blur-xl border-t border-white/10">
+            <div class="px-4 py-6 space-y-1">
+                <a href="#home" class="mobile-nav-link">হোম</a>
+                <a href="#about" class="mobile-nav-link">সম্পর্কে</a>
+                <a href="#events" class="mobile-nav-link">অনুষ্ঠান</a>
+                <a href="#schedule" class="mobile-nav-link">সময়সূচি</a>
+                <a href="#gallery" class="mobile-nav-link">গ্যালারি</a>
+                <a href="#registration" class="mobile-nav-link">নিবন্ধন</a>
+                <a href="#contact" class="mobile-nav-link">যোগাযোগ</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-gradient-to-br from-primary-900 via-primary-800 to-primary-900"></div>
+
+        <!-- Animated particles -->
+        <div class="particles absolute inset-0 pointer-events-none" id="particles"></div>
+
+        <!-- Decorative shapes -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-accent-500/10 rounded-full blur-3xl animate-pulse"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] border border-white/5 rounded-full"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] border border-white/5 rounded-full"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-5 py-2 mb-8 animate-fade-in-down">
+                <span class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span>
+                <span class="text-white/90 text-sm">প্রতিষ্ঠা: ১২ জুলাই ১৯৬৪ | EIIN: 111548</span>
+            </div>
+
+            <!-- Title -->
+            <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-white mb-4 animate-fade-in-up font-display tracking-tight">
+                সমাবর্তন
+                <span class="text-accent-400">২০২৬</span>
+            </h1>
+
+            <!-- School Name -->
+            <h2 class="text-xl sm:text-2xl md:text-3xl text-white/80 font-light mb-6 animate-fade-in-up" style="animation-delay: 0.2s;">
+                শাঁখচূড়া উচ্চ বিদ্যালয়
+            </h2>
+
+            <!-- Tagline -->
+            <p class="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto mb-10 animate-fade-in-up" style="animation-delay: 0.4s;">
+                ব্রহ্মপুত্র তীরে অবস্থিত আমাদের প্রিয় বিদ্যাপীঠের পুনর্মিলনী ও বার্ষিক সমাবর্তন অনুষ্ঠান
+            </p>
+
+            <!-- Countdown -->
+            <div class="flex flex-wrap justify-center gap-4 sm:gap-6 mb-12 animate-fade-in-up" style="animation-delay: 0.6s;">
+                <div class="countdown-box">
+                    <span id="days" class="text-3xl sm:text-4xl font-bold text-white">00</span>
+                    <span class="text-xs text-white/50 uppercase tracking-wider">দিন</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="hours" class="text-3xl sm:text-4xl font-bold text-white">00</span>
+                    <span class="text-xs text-white/50 uppercase tracking-wider">ঘণ্টা</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="minutes" class="text-3xl sm:text-4xl font-bold text-white">00</span>
+                    <span class="text-xs text-white/50 uppercase tracking-wider">মিনিট</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="seconds" class="text-3xl sm:text-4xl font-bold text-white">00</span>
+                    <span class="text-xs text-white/50 uppercase tracking-wider">সেকেন্ড</span>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 animate-fade-in-up" style="animation-delay: 0.8s;">
+                <a href="#registration" class="btn-primary">
+                    <i class="fas fa-user-plus mr-2"></i> নিবন্ধন করুন
+                </a>
+                <a href="#events" class="btn-secondary">
+                    <i class="fas fa-calendar-alt mr-2"></i> অনুষ্ঠানসূচি দেখুন
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-white/40 hover:text-white/80 transition-colors">
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="py-20 lg:py-28 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 scroll-animate">
+                <span class="inline-block bg-primary-100 text-primary-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">আমাদের সম্পর্কে</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary-900 mb-4">
+                    শাঁখচূড়া উচ্চ বিদ্যালয়
+                </h2>
+                <div class="w-20 h-1 bg-accent-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left: Info -->
+                <div class="scroll-animate">
+                    <h3 class="text-2xl font-bold text-primary-800 mb-6">৬০ বছরের গৌরবময় পথচলা</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        ১৯৬৪ সালের ১২ জুলাই ময়মনসিংহ জেলার গফরগাঁও উপজেলার পাঁচবাগ ইউনিয়নের পাগলা থানার শাঁখচূড়া গ্রামে ব্রহ্মপুত্র নদীর তীরে প্রকৃতির মনোরম পরিবেশে প্রতিষ্ঠিত হয় শাঁখচূড়া উচ্চ বিদ্যালয়। মাওলানা এম. আব্দুল হালিম এবং এ.বি.এম. মুসলেহ উদ্দিন আহমেদ সহ বিদ্যোৎসাহী ব্যক্তিদের প্রচেষ্টায় এই বিদ্যাপীঠ আজ শিক্ষার আলো ছড়িয়ে যাচ্ছে।
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        সমাবর্তন ২০২৬ হলো আমাদের বার্ষিক পুনর্মিলনী অনুষ্ঠান, যেখানে প্রাক্তন ছাত্র-ছাত্রী, বর্তমান শিক্ষার্থী, শিক্ষকমণ্ডলী এবং অভিভাবকগণ একত্রিত হয়ে স্মৃতিচারণ, সাংস্কৃতিক অনুষ্ঠান এবং আনন্দময় সময় কাটাবেন।
+                    </p>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                        <div class="stat-card">
+                            <i class="fas fa-calendar-check text-accent-500 text-2xl mb-2"></i>
+                            <span class="text-2xl font-bold text-primary-900 counter" data-target="62">0</span>
+                            <span class="text-sm text-gray-500">বছর</span>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-user-graduate text-accent-500 text-2xl mb-2"></i>
+                            <span class="text-2xl font-bold text-primary-900 counter" data-target="994">0</span>
+                            <span class="text-sm text-gray-500">শিক্ষার্থী</span>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-chalkboard-teacher text-accent-500 text-2xl mb-2"></i>
+                            <span class="text-2xl font-bold text-primary-900 counter" data-target="14">0</span>
+                            <span class="text-sm text-gray-500">শিক্ষক</span>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-trophy text-accent-500 text-2xl mb-2"></i>
+                            <span class="text-2xl font-bold text-primary-900 counter" data-target="500">0</span>
+                            <span class="text-sm text-gray-500">+ সাফল্য</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Image / Card -->
+                <div class="scroll-animate" style="animation-delay: 0.2s;">
+                    <div class="relative">
+                        <div class="bg-gradient-to-br from-primary-800 to-primary-900 rounded-2xl p-8 text-white shadow-2xl">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-16 h-16 bg-accent-500 rounded-xl flex items-center justify-center text-primary-900 font-bold text-2xl shadow-lg">
+                                    শা
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold">প্রধান শিক্ষকের বাণী</h4>
+                                    <p class="text-white/60 text-sm">মো. জাহিরুল ইসলাম</p>
+                                </div>
+                            </div>
+                            <blockquote class="text-white/80 leading-relaxed italic border-l-4 border-accent-500 pl-4 mb-6">
+                                "শিক্ষার আলো ছড়িয়ে দেওয়াই আমাদের মূল লক্ষ্য। সমাবর্তন হলো সেই উৎসব যেখানে আমরা আমাদের অতীত, বর্তমান ও ভবিষ্যতকে এক সুতোয় গাঁথি। প্রতিটি প্রাক্তন ছাত্র-ছাত্রী আমাদের গর্ব।"
+                            </blockquote>
+                            <div class="flex items-center gap-3 text-sm text-white/50">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>হালিমাবাদ, গফরগাঁও, ময়মনসিংহ</span>
+                            </div>
+                        </div>
+                        <!-- Decorative -->
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-accent-500/20 rounded-full blur-xl"></div>
+                        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-primary-500/20 rounded-full blur-xl"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EVENTS SECTION ===================== -->
+    <section id="events" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 scroll-animate">
+                <span class="inline-block bg-accent-500/10 text-accent-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">অনুষ্ঠানসমূহ</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary-900 mb-4">
+                    সমাবর্তনের ইভেন্টসমূহ
+                </h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">সমাবর্তন ২০২৬-এ আয়োজিত সকল অনুষ্ঠান ও প্রতিযোগিতা</p>
+                <div class="w-20 h-1 bg-accent-500 mx-auto rounded-full mt-4"></div>
+            </div>
+
+            <!-- Events Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Event 1 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.05s;">
+                    <div class="event-icon bg-red-50 text-red-500">
+                        <i class="fas fa-microphone-alt text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">বিতর্ক প্রতিযোগিতা</h3>
+                    <p class="text-gray-500 text-sm mb-4">আন্তঃশ্রেণি বিতর্ক প্রতিযোগিতা। প্রতিটি দলে ৩ জন করে সদস্য। বিষয়: শিক্ষা ও প্রযুক্তি।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>সকাল ১০:০০ - দুপুর ১২:০০</span>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.1s;">
+                    <div class="event-icon bg-blue-50 text-blue-500">
+                        <i class="fas fa-music text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">সাংস্কৃতিক অনুষ্ঠান</h3>
+                    <p class="text-gray-500 text-sm mb-4">গান, নাচ, আবৃত্তি ও নাটকের মাধ্যমে সাংস্কৃতিক সন্ধ্যা। সকলের জন্য উন্মুক্ত অংশগ্রহণ।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>বিকাল ৪:০০ - সন্ধ্যা ৭:০০</span>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.15s;">
+                    <div class="event-icon bg-green-50 text-green-500">
+                        <i class="fas fa-running text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">ক্রীড়া প্রতিযোগিতা</h3>
+                    <p class="text-gray-500 text-sm mb-4">ফুটবল, ক্রিকেট, ব্যাডমিন্টন ও দৌড় প্রতিযোগিতা। প্রাক্তন বনাম বর্তমান ছাত্র ম্যাচ।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>সকাল ৮:০০ - দুপুর ১:০০</span>
+                    </div>
+                </div>
+
+                <!-- Event 4 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.2s;">
+                    <div class="event-icon bg-purple-50 text-purple-500">
+                        <i class="fas fa-paint-brush text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">চিত্রাঙ্কন প্রতিযোগিতা</h3>
+                    <p class="text-gray-500 text-sm mb-4">স্বাধীন বিষয়ে চিত্রাঙ্কন। সকল শ্রেণির জন্য পৃথক বিভাগ। পুরস্কার বিতরণ অনুষ্ঠানে ঘোষণা।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>সকাল ১১:০০ - দুপুর ১:০০</span>
+                    </div>
+                </div>
+
+                <!-- Event 5 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.25s;">
+                    <div class="event-icon bg-amber-50 text-amber-500">
+                        <i class="fas fa-award text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">পুরস্কার বিতরণ</h3>
+                    <p class="text-gray-500 text-sm mb-4">মেধাবী শিক্ষার্থীদের পুরস্কার ও সম্মাননা প্রদান। প্রধান অতিথির বক্তব্য ও সনদপত্র বিতরণ।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>বিকাল ৩:০০ - ৪:০০</span>
+                    </div>
+                </div>
+
+                <!-- Event 6 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.3s;">
+                    <div class="event-icon bg-rose-50 text-rose-500">
+                        <i class="fas fa-users text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">পুনর্মিলনী সভা</h3>
+                    <p class="text-gray-500 text-sm mb-4">প্রাক্তন ছাত্র-ছাত্রীদের পুনর্মিলনী। স্মৃতিচারণ, ব্যাচ ফটো সেশন ও নেটওয়ার্কিং।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>দুপুর ১:০০ - বিকাল ৩:০০</span>
+                    </div>
+                </div>
+
+                <!-- Event 7 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.35s;">
+                    <div class="event-icon bg-cyan-50 text-cyan-500">
+                        <i class="fas fa-book-open text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">কুইজ প্রতিযোগিতা</h3>
+                    <p class="text-gray-500 text-sm mb-4">সাধারণ জ্ঞান, বিজ্ঞান ও গণিত বিষয়ে কুইজ। প্রতি দলে ৪ জন সদস্য। চূড়ান্ত পর্ব মঞ্চে।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>সকাল ১০:৩০ - দুপুর ১২:৩০</span>
+                    </div>
+                </div>
+
+                <!-- Event 8 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.4s;">
+                    <div class="event-icon bg-indigo-50 text-indigo-500">
+                        <i class="fas fa-utensils text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">খাদ্য উৎসব</h3>
+                    <p class="text-gray-500 text-sm mb-4">দেশীয় ঐতিহ্যবাহী খাবারের স্টল। পিঠা উৎসব ও রান্না প্রতিযোগিতা। সবার জন্য উন্মুক্ত।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>সকাল ৯:০০ - সন্ধ্যা ৬:০০</span>
+                    </div>
+                </div>
+
+                <!-- Event 9 -->
+                <div class="event-card scroll-animate" style="animation-delay: 0.45s;">
+                    <div class="event-icon bg-teal-50 text-teal-500">
+                        <i class="fas fa-tree text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-900 mb-2">বৃক্ষরোপণ কর্মসূচি</h3>
+                    <p class="text-gray-500 text-sm mb-4">বিদ্যালয় চত্বরে স্মৃতি বৃক্ষরোপণ। প্রতিটি ব্যাচের নামে একটি করে গাছ রোপণ করা হবে।</p>
+                    <div class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fas fa-clock"></i>
+                        <span>সকাল ৯:৩০ - ১০:৩০</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SCHEDULE SECTION ===================== -->
+    <section id="schedule" class="py-20 lg:py-28 bg-gradient-to-b from-primary-900 to-primary-800 text-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 scroll-animate">
+                <span class="inline-block bg-white/10 text-accent-400 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">সময়সূচি</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
+                    অনুষ্ঠানের সময়সূচি
+                </h2>
+                <p class="text-white/50 max-w-2xl mx-auto">সমাবর্তন ২০২৬-এর বিস্তারিত সময়সূচি</p>
+                <div class="w-20 h-1 bg-accent-500 mx-auto rounded-full mt-4"></div>
+            </div>
+
+            <!-- Day Tabs -->
+            <div class="flex justify-center gap-4 mb-12 scroll-animate">
+                <button class="day-tab active" data-day="day1">
+                    <span class="text-xs opacity-60">শুক্রবার</span>
+                    <span class="text-lg font-bold">দিন ১</span>
+                </button>
+                <button class="day-tab" data-day="day2">
+                    <span class="text-xs opacity-60">শনিবার</span>
+                    <span class="text-lg font-bold">দিন ২</span>
+                </button>
+            </div>
+
+            <!-- Day 1 Timeline -->
+            <div id="day1" class="schedule-content active">
+                <div class="relative">
+                    <!-- Timeline line -->
+                    <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-white/10 md:-translate-x-0.5"></div>
+
+                    <!-- Item 1 -->
+                    <div class="timeline-item scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12">
+                            <div class="timeline-time">সকাল ৮:০০</div>
+                            <h4 class="font-bold text-lg">উদ্বোধনী অনুষ্ঠান</h4>
+                            <p class="text-white/50 text-sm">পতাকা উত্তোলন, জাতীয় সংগীত ও প্রদীপ প্রজ্জ্বলন</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item md:flex-row-reverse scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12 md:text-right">
+                            <div class="timeline-time">সকাল ৯:৩০</div>
+                            <h4 class="font-bold text-lg">বৃক্ষরোপণ কর্মসূচি</h4>
+                            <p class="text-white/50 text-sm">স্মৃতি বৃক্ষরোপণ ও ক্যাম্পাস পরিদর্শন</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12">
+                            <div class="timeline-time">সকাল ১০:০০</div>
+                            <h4 class="font-bold text-lg">বিতর্ক ও কুইজ প্রতিযোগিতা</h4>
+                            <p class="text-white/50 text-sm">সকল প্রতিযোগী নিজ নিজ স্থানে উপস্থিত থাকুন</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="timeline-item md:flex-row-reverse scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12 md:text-right">
+                            <div class="timeline-time">দুপুর ১:০০</div>
+                            <h4 class="font-bold text-lg">মধ্যাহ্ন বিরতি ও পুনর্মিলনী</h4>
+                            <p class="text-white/50 text-sm">দুপুরের খাবার, ব্যাচওয়ারি স্মৃতিচারণ ও আড্ডা</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="timeline-item scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12">
+                            <div class="timeline-time">বিকাল ৩:০০</div>
+                            <h4 class="font-bold text-lg">পুরস্কার বিতরণ</h4>
+                            <p class="text-white/50 text-sm">মেধাবীদের সম্মাননা ও সনদপত্র প্রদান</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="timeline-item md:flex-row-reverse scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12 md:text-right">
+                            <div class="timeline-time">বিকাল ৪:০০</div>
+                            <h4 class="font-bold text-lg">সাংস্কৃতিক সন্ধ্যা</h4>
+                            <p class="text-white/50 text-sm">গান, নাচ, আবৃত্তি ও নাটক পরিবেশনা</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 Timeline -->
+            <div id="day2" class="schedule-content hidden">
+                <div class="relative">
+                    <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-white/10 md:-translate-x-0.5"></div>
+
+                    <!-- Item 1 -->
+                    <div class="timeline-item scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12">
+                            <div class="timeline-time">সকাল ৮:০০</div>
+                            <h4 class="font-bold text-lg">ক্রীড়া প্রতিযোগিতা</h4>
+                            <p class="text-white/50 text-sm">ফুটবল, ক্রিকেট ও দৌড় প্রতিযোগিতা শুরু</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item md:flex-row-reverse scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12 md:text-right">
+                            <div class="timeline-time">সকাল ১১:০০</div>
+                            <h4 class="font-bold text-lg">চিত্রাঙ্কন প্রতিযোগিতা</h4>
+                            <p class="text-white/50 text-sm">সকল শ্রেণির জন্য পৃথক বিভাগে প্রতিযোগিতা</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12">
+                            <div class="timeline-time">দুপুর ১:০০</div>
+                            <h4 class="font-bold text-lg">খাদ্য উৎসব ও পিঠা মেলা</h4>
+                            <p class="text-white/50 text-sm">দেশীয় খাবারের স্টল ও রান্না প্রতিযোগিতা</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="timeline-item md:flex-row-reverse scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12 md:text-right">
+                            <div class="timeline-time">বিকাল ৩:০০</div>
+                            <h4 class="font-bold text-lg">ক্রীড়া ফাইনাল ও পুরস্কার</h4>
+                            <p class="text-white/50 text-sm">চূড়ান্ত ম্যাচ ও ক্রীড়া পুরস্কার বিতরণ</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="timeline-item scroll-animate">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content ml-12 md:ml-0 md:w-5/12">
+                            <div class="timeline-time">বিকাল ৫:০০</div>
+                            <h4 class="font-bold text-lg">সমাপনী অনুষ্ঠান</h4>
+                            <p class="text-white/50 text-sm">সমাপনী বক্তব্য, গ্রুপ ছবি ও বিদায় সংবর্ধনা</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== GALLERY SECTION ===================== -->
+    <section id="gallery" class="py-20 lg:py-28 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 scroll-animate">
+                <span class="inline-block bg-primary-100 text-primary-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">স্মৃতিচারণ</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary-900 mb-4">
+                    ফটো গ্যালারি
+                </h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">আমাদের বিদ্যালয়ের স্মৃতিময় মুহূর্তগুলো</p>
+                <div class="w-20 h-1 bg-accent-500 mx-auto rounded-full mt-4"></div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="gallery-item col-span-2 row-span-2 scroll-animate">
+                    <div class="gallery-placeholder bg-gradient-to-br from-primary-800 to-primary-600">
+                        <i class="fas fa-school text-5xl text-white/30 mb-3"></i>
+                        <span class="text-white/60 text-sm">বিদ্যালয় ভবন</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" style="animation-delay: 0.05s;">
+                    <div class="gallery-placeholder bg-gradient-to-br from-emerald-700 to-emerald-500">
+                        <i class="fas fa-tree text-3xl text-white/30 mb-2"></i>
+                        <span class="text-white/60 text-xs">ক্যাম্পাস</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" style="animation-delay: 0.1s;">
+                    <div class="gallery-placeholder bg-gradient-to-br from-amber-700 to-amber-500">
+                        <i class="fas fa-users text-3xl text-white/30 mb-2"></i>
+                        <span class="text-white/60 text-xs">গ্রুপ ফটো</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" style="animation-delay: 0.15s;">
+                    <div class="gallery-placeholder bg-gradient-to-br from-rose-700 to-rose-500">
+                        <i class="fas fa-trophy text-3xl text-white/30 mb-2"></i>
+                        <span class="text-white/60 text-xs">পুরস্কার বিতরণ</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" style="animation-delay: 0.2s;">
+                    <div class="gallery-placeholder bg-gradient-to-br from-blue-700 to-blue-500">
+                        <i class="fas fa-futbol text-3xl text-white/30 mb-2"></i>
+                        <span class="text-white/60 text-xs">ক্রীড়া</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" style="animation-delay: 0.25s;">
+                    <div class="gallery-placeholder bg-gradient-to-br from-purple-700 to-purple-500">
+                        <i class="fas fa-music text-3xl text-white/30 mb-2"></i>
+                        <span class="text-white/60 text-xs">সাংস্কৃতিক</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" style="animation-delay: 0.3s;">
+                    <div class="gallery-placeholder bg-gradient-to-br from-indigo-700 to-indigo-500">
+                        <i class="fas fa-water text-3xl text-white/30 mb-2"></i>
+                        <span class="text-white/60 text-xs">ব্রহ্মপুত্র</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" style="animation-delay: 0.35s;">
+                    <div class="gallery-placeholder bg-gradient-to-br from-teal-700 to-teal-500">
+                        <i class="fas fa-chalkboard text-3xl text-white/30 mb-2"></i>
+                        <span class="text-white/60 text-xs">শ্রেণিকক্ষ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== REGISTRATION SECTION ===================== -->
+    <section id="registration" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 scroll-animate">
+                <span class="inline-block bg-emerald-50 text-emerald-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">নিবন্ধন</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary-900 mb-4">
+                    এখনই নিবন্ধন করুন
+                </h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">সমাবর্তন ২০২৬-এ অংশগ্রহণ করতে নিচের ফর্মটি পূরণ করুন</p>
+                <div class="w-20 h-1 bg-accent-500 mx-auto rounded-full mt-4"></div>
+            </div>
+
+            <!-- Registration Form -->
+            <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 sm:p-10 scroll-animate">
+                <form id="registrationForm" class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <!-- Name -->
+                        <div class="form-group">
+                            <label for="name" class="form-label">পূর্ণ নাম <span class="text-red-500">*</span></label>
+                            <input type="text" id="name" name="name" required placeholder="আপনার পূর্ণ নাম লিখুন" class="form-input">
+                        </div>
+                        <!-- Phone -->
+                        <div class="form-group">
+                            <label for="phone" class="form-label">মোবাইল নম্বর <span class="text-red-500">*</span></label>
+                            <input type="tel" id="phone" name="phone" required placeholder="০১XXXXXXXXX" class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label for="email" class="form-label">ইমেইল</label>
+                            <input type="email" id="email" name="email" placeholder="example@email.com" class="form-input">
+                        </div>
+                        <!-- Batch -->
+                        <div class="form-group">
+                            <label for="batch" class="form-label">SSC ব্যাচ <span class="text-red-500">*</span></label>
+                            <select id="batch" name="batch" required class="form-input">
+                                <option value="">ব্যাচ নির্বাচন করুন</option>
+                                <option value="বর্তমান শিক্ষার্থী">বর্তমান শিক্ষার্থী</option>
+                                <option value="2025">২০২৫</option>
+                                <option value="2024">২০২৪</option>
+                                <option value="2023">২০২৩</option>
+                                <option value="2022">২০২২</option>
+                                <option value="2021">২০২১</option>
+                                <option value="2020">২০২০</option>
+                                <option value="2019">২০১৯</option>
+                                <option value="2018">২০১৮</option>
+                                <option value="2015-2017">২০১৫ - ২০১৭</option>
+                                <option value="2010-2014">২০১০ - ২০১৪</option>
+                                <option value="2005-2009">২০০৫ - ২০০৯</option>
+                                <option value="2000-2004">২০০০ - ২০০৪</option>
+                                <option value="1990-1999">১৯৯০ - ১৯৯৯</option>
+                                <option value="1980-1989">১৯৮০ - ১৯৮৯</option>
+                                <option value="1970-1979">১৯৭০ - ১৯৭৯</option>
+                                <option value="other">অন্যান্য</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Role -->
+                    <div class="form-group">
+                        <label class="form-label">আপনি কে? <span class="text-red-500">*</span></label>
+                        <div class="flex flex-wrap gap-4 mt-2">
+                            <label class="radio-label">
+                                <input type="radio" name="role" value="প্রাক্তন ছাত্র/ছাত্রী" required class="radio-input">
+                                <span>প্রাক্তন ছাত্র/ছাত্রী</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="role" value="বর্তমান শিক্ষার্থী" class="radio-input">
+                                <span>বর্তমান শিক্ষার্থী</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="role" value="শিক্ষক" class="radio-input">
+                                <span>শিক্ষক</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="role" value="অভিভাবক" class="radio-input">
+                                <span>অভিভাবক</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="role" value="অতিথি" class="radio-input">
+                                <span>অতিথি</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Events -->
+                    <div class="form-group">
+                        <label class="form-label">কোন অনুষ্ঠানে অংশ নিতে চান?</label>
+                        <div class="flex flex-wrap gap-3 mt-2">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="বিতর্ক" class="checkbox-input">
+                                <span>বিতর্ক</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="কুইজ" class="checkbox-input">
+                                <span>কুইজ</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="সাংস্কৃতিক" class="checkbox-input">
+                                <span>সাংস্কৃতিক</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="ক্রীড়া" class="checkbox-input">
+                                <span>ক্রীড়া</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="events" value="চিত্রাঙ্কন" class="checkbox-input">
+                                <span>চিত্রাঙ্কন</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="form-group">
+                        <label for="message" class="form-label">আপনার বার্তা (ঐচ্ছিক)</label>
+                        <textarea id="message" name="message" rows="3" placeholder="বিদ্যালয়ের স্মৃতি বা কোনো বার্তা লিখুন..." class="form-input resize-none"></textarea>
+                    </div>
+
+                    <!-- Submit -->
+                    <button type="submit" id="submitBtn" class="w-full btn-primary text-center justify-center text-lg py-4">
+                        <i class="fas fa-paper-plane mr-2"></i>
+                        নিবন্ধন সম্পন্ন করুন
+                    </button>
+                </form>
+
+                <!-- Success Message -->
+                <div id="successMessage" class="hidden text-center py-10">
+                    <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-check text-emerald-500 text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary-900 mb-2">নিবন্ধন সফল হয়েছে!</h3>
+                    <p class="text-gray-500">সমাবর্তন ২০২৬-এ আপনাকে স্বাগতম। বিস্তারিত তথ্য শীঘ্রই জানানো হবে।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== COMMITTEE SECTION ===================== -->
+    <section class="py-20 lg:py-28 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <span class="inline-block bg-primary-100 text-primary-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">আয়োজক</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary-900 mb-4">
+                    আয়োজন কমিটি
+                </h2>
+                <div class="w-20 h-1 bg-accent-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Member 1 -->
+                <div class="committee-card scroll-animate">
+                    <div class="w-20 h-20 bg-gradient-to-br from-primary-700 to-primary-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4 shadow-lg">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4 class="font-bold text-primary-900 text-lg">মো. জাহিরুল ইসলাম</h4>
+                    <p class="text-accent-600 text-sm font-semibold">প্রধান শিক্ষক</p>
+                    <p class="text-gray-400 text-xs mt-1">সভাপতি</p>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="committee-card scroll-animate" style="animation-delay: 0.1s;">
+                    <div class="w-20 h-20 bg-gradient-to-br from-emerald-700 to-emerald-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4 shadow-lg">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4 class="font-bold text-primary-900 text-lg">শাহ মো. আকবর হোসাইন</h4>
+                    <p class="text-accent-600 text-sm font-semibold">সহকারী প্রধান শিক্ষক</p>
+                    <p class="text-gray-400 text-xs mt-1">সহ-সভাপতি</p>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="committee-card scroll-animate" style="animation-delay: 0.2s;">
+                    <div class="w-20 h-20 bg-gradient-to-br from-amber-600 to-amber-400 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4 shadow-lg">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h4 class="font-bold text-primary-900 text-lg">আয়োজন সচিব</h4>
+                    <p class="text-accent-600 text-sm font-semibold">প্রাক্তন ছাত্র প্রতিনিধি</p>
+                    <p class="text-gray-400 text-xs mt-1">সাধারণ সম্পাদক</p>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="committee-card scroll-animate" style="animation-delay: 0.3s;">
+                    <div class="w-20 h-20 bg-gradient-to-br from-rose-600 to-rose-400 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4 shadow-lg">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h4 class="font-bold text-primary-900 text-lg">কোষাধ্যক্ষ</h4>
+                    <p class="text-accent-600 text-sm font-semibold">ম্যানেজিং কমিটি সদস্য</p>
+                    <p class="text-gray-400 text-xs mt-1">অর্থ সম্পাদক</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <span class="inline-block bg-accent-500/10 text-accent-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">যোগাযোগ</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary-900 mb-4">
+                    আমাদের সাথে যোগাযোগ
+                </h2>
+                <div class="w-20 h-1 bg-accent-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Address -->
+                <div class="contact-card scroll-animate">
+                    <div class="w-14 h-14 bg-primary-100 rounded-xl flex items-center justify-center text-primary-700 text-2xl mb-4">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4 class="font-bold text-primary-900 text-lg mb-2">ঠিকানা</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        শাঁখচূড়া উচ্চ বিদ্যালয়<br>
+                        হালিমাবাদ, গফরগাঁও<br>
+                        ময়মনসিংহ, বাংলাদেশ
+                    </p>
+                </div>
+
+                <!-- Phone -->
+                <div class="contact-card scroll-animate" style="animation-delay: 0.1s;">
+                    <div class="w-14 h-14 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-600 text-2xl mb-4">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h4 class="font-bold text-primary-900 text-lg mb-2">ফোন</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        <a href="tel:+8801719065708" class="hover:text-primary-600 transition-colors">০১৭১৯-০৬৫৭০৮</a><br>
+                        <span class="text-xs text-gray-400">(প্রধান শিক্ষক)</span>
+                    </p>
+                </div>
+
+                <!-- Email -->
+                <div class="contact-card scroll-animate" style="animation-delay: 0.2s;">
+                    <div class="w-14 h-14 bg-accent-100 rounded-xl flex items-center justify-center text-accent-600 text-2xl mb-4">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4 class="font-bold text-primary-900 text-lg mb-2">ইমেইল</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        <a href="mailto:shankchurahs@gmail.com" class="hover:text-primary-600 transition-colors">shankchurahs@gmail.com</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Map Embed -->
+            <div class="mt-12 rounded-2xl overflow-hidden shadow-xl scroll-animate">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14485.25!2d90.55!3d24.55!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDMzJzAwLjAiTiA5MMKwMzMnMDAuMCJF!5e0!3m2!1sen!2sbd!4v1"
+                    width="100%"
+                    height="350"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    class="w-full"
+                    title="শাঁখচূড়া উচ্চ বিদ্যালয় মানচিত্র">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="bg-primary-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Top Footer -->
+            <div class="grid md:grid-cols-3 gap-10 py-16 border-b border-white/10">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 bg-accent-500 rounded-full flex items-center justify-center text-primary-900 font-bold text-xl shadow-lg">
+                            শা
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">শাঁখচূড়া উচ্চ বিদ্যালয়</h4>
+                            <p class="text-white/40 text-sm">সমাবর্তন ২০২৬</p>
+                        </div>
+                    </div>
+                    <p class="text-white/50 text-sm leading-relaxed">
+                        ব্রহ্মপুত্র তীরে অবস্থিত শিক্ষার আলোকবর্তিকা। ১৯৬৪ সাল থেকে জ্ঞানের আলো ছড়িয়ে যাচ্ছে।
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4">দ্রুত লিংক</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-white/50 hover:text-accent-400 transition-colors text-sm"><i class="fas fa-chevron-right text-xs mr-2"></i>হোম</a></li>
+                        <li><a href="#about" class="text-white/50 hover:text-accent-400 transition-colors text-sm"><i class="fas fa-chevron-right text-xs mr-2"></i>সম্পর্কে</a></li>
+                        <li><a href="#events" class="text-white/50 hover:text-accent-400 transition-colors text-sm"><i class="fas fa-chevron-right text-xs mr-2"></i>অনুষ্ঠান</a></li>
+                        <li><a href="#schedule" class="text-white/50 hover:text-accent-400 transition-colors text-sm"><i class="fas fa-chevron-right text-xs mr-2"></i>সময়সূচি</a></li>
+                        <li><a href="#registration" class="text-white/50 hover:text-accent-400 transition-colors text-sm"><i class="fas fa-chevron-right text-xs mr-2"></i>নিবন্ধন</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social & Website -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4">সোশ্যাল মিডিয়া</h4>
+                    <div class="flex gap-3 mb-6">
+                        <a href="https://facebook.com" target="_blank" rel="noopener" class="social-icon bg-blue-600 hover:bg-blue-700">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" class="social-icon bg-red-600 hover:bg-red-700">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://wa.me/8801719065708" target="_blank" rel="noopener" class="social-icon bg-green-600 hover:bg-green-700">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:shankchurahs@gmail.com" class="social-icon bg-amber-600 hover:bg-amber-700">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    <h4 class="font-bold text-sm mb-2">অফিসিয়াল ওয়েবসাইট</h4>
+                    <a href="https://shankhchurahs.edu.bd" target="_blank" rel="noopener" class="text-accent-400 hover:text-accent-300 text-sm transition-colors">
+                        <i class="fas fa-globe mr-1"></i> shankhchurahs.edu.bd
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/30">
+                <p>&copy; ২০২৬ শাঁখচূড়া উচ্চ বিদ্যালয়। সর্বস্বত্ব সংরক্ষিত।</p>
+                <p>সমাবর্তন ২০২৬ | শাঁখচূড়া উচ্চ বিদ্যালয়</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="fixed bottom-6 right-6 w-12 h-12 bg-primary-800 text-white rounded-full shadow-xl flex items-center justify-center opacity-0 invisible transition-all duration-300 hover:bg-accent-500 hover:text-primary-900 z-40" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
